@@ -8,6 +8,7 @@ Each directory under skills/ is one skill with a SKILL.md. Each directory under 
 - cli-design: CLI structure, flags, output, exit codes (from developer plugin)
 - pulumi-kind-lifecycle: Pulumi/kind/Cilium stack lifecycle (from developer plugin)
 - developer-agent: Git, versioning, CI/CD, testing guidance (ported from the developer agent)
+- orchestration: plan, delegate in parallel waves, integrate and verify with delegate_task
 
 ## Plugins
 | Plugin | Tool | What it does |
