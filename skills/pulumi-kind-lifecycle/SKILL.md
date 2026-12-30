@@ -1,6 +1,9 @@
 ---
 name: pulumi-kind-lifecycle
 description: Pulumi (Python) lifecycle for local kind clusters with Cilium, cert-manager and a Cilium ClusterMesh, including the preview, up and destroy order, stuck Helm uninstall recovery and state fixes, plus design best practices. Use for pulumi up, preview or destroy on kind stacks, Helm release problems with Cilium, or tearing down a local mesh.
+metadata:
+  hermes:
+    tags: [itl, pulumi, kind, cilium, kubernetes]
 ---
 
 # Pulumi kind lifecycle

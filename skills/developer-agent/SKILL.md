@@ -2,6 +2,9 @@
 name: developer-agent
 description: Use for Git, PRs, CI/CD, local testing and releases.
 version: 2.0.0
+metadata:
+  hermes:
+    tags: [itl, git, ci-cd, testing, release]
 ---
 
 # Developer Agent

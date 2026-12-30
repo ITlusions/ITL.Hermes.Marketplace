@@ -1,6 +1,9 @@
 ---
 name: advanced-secure-programming
 description: Advanced secure-programming practices beyond basic hygiene - OAuth2/OIDC/JWT token lifecycle and validation pitfalls, grant-type security tradeoffs, blast-radius-bounded credential sharing, supply-chain security, cryptography usage rules, and explicit threat-modeling. Use when designing authentication/authorization flows, choosing between OAuth2 grant types, reviewing token/JWKS validation code, evaluating dependency/supply-chain risk, or writing a security-model document for a system. Companion to the `python-app-guidelines` skill's basic "Secure coding" section - this one is deeper and protocol/design-focused, not line-level hygiene.
+metadata:
+  hermes:
+    tags: [itl, security, oauth2, jwt, threat-modeling]
 ---
 
 # Advanced Secure Programming
