@@ -30,6 +30,7 @@ Don't use for: reviewing one PR (`github`) or designing auth flows (`advanced-se
 - Windows host: no Cygwin tooling; use Python, WSL or PowerShell, and give native programs `C:/...` paths.
 
 ## Repo audit
+0. A request like "review all security" means the org the thread or project names: start the read-only audit and state that scope. First look for an earlier dated audit folder in the user's home. If one exists, run a delta: rescan only new repos and repos pushed since (copy its scan script), re-read the org settings, confirm the flagged files still exist, and label what was not re-run (e.g. images).
 1. `gh repo list <org> --limit 500 --json name,isArchived,isFork,visibility,defaultBranchRef,pushedAt`.
 2. Write a scan script to a file (inline heredocs can be blocked, always in unattended turns) that clones with full history and writes one JSON per repo, so a rerun resumes. Run it in the background with notify.
 3. Per repo:
@@ -39,12 +40,15 @@ Don't use for: reviewing one PR (`github`) or designing auth flows (`advanced-se
    - `Dockerfile` base images
    - Helm: `dependency build`, `lint --strict`, `template` with an isolated `HELM_REPOSITORY_CONFIG`/`CACHE` (a stale global cache invalidates every result; see `helm-chart-authoring`)
 4. Org and repo settings via `gh api`: 2FA requirement, default workflow token permission and PR approval, fork PR approval, runner groups, branch protection, secret scanning, Dependabot. An HTTP 403/404 means unavailable or disabled, not zero alerts. On GitHub Free only public repos can be protected.
-5. Exclude forks from totals.
+5. Exclude forks from totals. Check `fork`/`parent` on new repos, since a fork floods the secret and dependency results with upstream noise.
+- If `trivy fs` hits a Maven repository rate limit, rerun that repo with `--offline-scan` and report it as partial.
+- A self-hosted-on-`pull_request` hit needs the `runs-on` expression and triggers read before it is reported; a guard can route fork PRs to hosted runners.
 
 ## Secret triage
 - Order: public repos, private keys, cloud and trading/bookkeeping tokens, then the rest. Check HEAD and history; a removed secret is still leaked.
 - Placeholders and built-in role IDs are common false positives. Count unreviewed test/docs/fork hits as unreviewed.
-- Fix is revoke or rotate first; deleting the file is not enough.
+- For each real leak, search the same repo by file for companion credentials (token caches, `conf/*`, other scripts with the same key); pattern scanners miss saved access tokens.
+- Fix is revoke or rotate first; deleting the file is not enough. For a public repo, also offer to make it private as immediate containment (needs the user's yes; it does not undo copies).
 
 ## Cluster secrets in logs
 - Match the real Secret values in memory against every log line (plain, URL, JSON-escaped and all three base64 alignments); output only secret ns/name/key, log ns/app/container and counts.
@@ -63,3 +67,8 @@ Don't use for: reviewing one PR (`github`) or designing auth flows (`advanced-se
 
 ## Output
 Keep scripts, raw JSON and the Markdown report in one dated folder under the user's home; open or attach the report.
+
+## Findings on a kanban board
+- One card per finding or incident, plus one for audit gaps; never secret values. Keep them blocked and assigned to the owner so no agent picks them up.
+- Each card carries severity, confidence, state, `file:line` (or per-repo breakdown) and the containment step, so the owner can act without opening raw JSON.
+- When another agent already created the cards, check them against the report and add missing detail as comments instead of duplicating cards.
