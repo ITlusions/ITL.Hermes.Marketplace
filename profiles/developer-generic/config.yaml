@@ -53,4 +53,5 @@ _config_version: 61
 plugins:
   enabled:
   - claude-subscription-directsdk-experimental
+  - github-copilot
   - security-guidance
