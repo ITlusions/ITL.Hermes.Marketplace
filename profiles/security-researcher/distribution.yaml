@@ -1,0 +1,8 @@
+name: security-researcher
+version: 1.1.0
+description: "Authorized security research: scoping, repository and image audits, secret triage, secure design review, LLM and agent security, and exploitation labs."
+author: ITlusions
+env_requires:
+  - name: GITHUB_TOKEN
+    description: Read-only Contents access to the private marketplace repo
+    required: false

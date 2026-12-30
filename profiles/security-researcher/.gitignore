@@ -1,0 +1,12 @@
+.env
+auth.json
+auth.lock
+memories/
+sessions/
+logs/
+workspace/
+plans/
+home/
+local/
+*_cache/
+state.db*
