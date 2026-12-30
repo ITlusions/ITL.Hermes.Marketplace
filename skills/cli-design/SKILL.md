@@ -1,6 +1,9 @@
 ---
 name: cli-design
 description: How to build a command-line tool well - command structure, arguments and flags, output for humans and machines, exit codes, errors, configuration, secrets, help and completion, packaging, and testing. Use when designing or reviewing a CLI, adding a subcommand or flag, or deciding how a CLI should read input, print results, or fail.
+metadata:
+  hermes:
+    tags: [itl, cli, design, developer-experience]
 ---
 
 # CLI Design

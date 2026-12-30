@@ -1,0 +1,30 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "autonomous-ai-agents",
+      "skills": [
+        "orchestration"
+      ]
+    },
+    {
+      "title": "devops",
+      "skills": [
+        "pulumi-kind-lifecycle"
+      ]
+    },
+    {
+      "title": "security",
+      "skills": [
+        "advanced-secure-programming"
+      ]
+    },
+    {
+      "title": "software-development",
+      "skills": [
+        "cli-design",
+        "developer-agent"
+      ]
+    }
+  ]
+}

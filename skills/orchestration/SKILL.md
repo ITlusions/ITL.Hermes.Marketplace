@@ -2,6 +2,9 @@
 name: orchestration
 description: Use when a task splits into several independent or staged parts - plan a dependency graph, delegate in parallel waves with delegate_task, then integrate and verify.
 version: 1.0.0
+metadata:
+  hermes:
+    tags: [itl, orchestration, delegation, planning]
 ---
 
 # Advanced orchestration
