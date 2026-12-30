@@ -16,6 +16,13 @@ Each directory under skills/ is one skill with a SKILL.md. Each directory under 
 | structured-reasoning | structured_reasoning | Answers a question with a fixed five-step procedure and logs each run to runs.jsonl |
 | decision-log | record_decision | Records the decision taken after a run, linked by run_id, in decisions.jsonl |
 
+## Profiles
+| Profile | What it is for |
+| --- | --- |
+| developer | Git, CI/CD, testing, secure coding, Helm, Pulumi and Kubernetes. See [profiles/developer](profiles/developer/README.md) |
+| developer-generic | Generic development on infra, helm-charts and IaC with team conventions. See [profiles/developer-generic](profiles/developer-generic/README.md) |
+| security-researcher | Authorized security testing, audits and exploitation labs. See [profiles/security-researcher](profiles/security-researcher/README.md) |
+
 ## Use
 Private repo: set GITHUB_TOKEN (read-only Contents access) in the Hermes .env file.
 
