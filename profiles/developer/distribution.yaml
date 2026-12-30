@@ -1,5 +1,5 @@
 name: developer
-version: 1.0.0
+version: 1.1.0
 description: 'Software development: Git and GitHub workflows, CI/CD, testing, secure coding, CLI design, Pulumi and Kubernetes.'
 author: ITlusions
 env_requires:
