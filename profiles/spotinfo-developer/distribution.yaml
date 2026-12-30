@@ -1,0 +1,8 @@
+name: spotinfo-developer
+version: 1.0.0
+description: "SPOTinfo development: SPOTinfo/infra, helm-charts and spotinfo-iac, with the team's Git, CI, review and deploy conventions."
+author: ITlusions
+env_requires:
+  - name: GITHUB_TOKEN
+    description: Read-only Contents access to the private marketplace repo
+    required: false
