@@ -17,7 +17,12 @@ The persona expects local clones under `D:\repos\SpotINFO`. Change `SOUL.md` if 
 Plugins are not bundled. Install and enable them:
 
     hermes -p spotinfo-developer plugins install claude-subscription-directsdk
+    hermes -p spotinfo-developer plugins install github-copilot
     hermes -p spotinfo-developer plugins enable security-guidance
+
+For Copilot, sign in once per profile with your own GitHub account:
+
+    hermes -p spotinfo-developer auth add copilot
 
 ## Not included
 
