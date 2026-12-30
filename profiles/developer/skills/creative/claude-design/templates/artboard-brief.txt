@@ -1,0 +1,17 @@
+Design a new <PAGE> artboard for this site (<ORG>, live at <URL>, this repo is its source).
+
+First read the real templates, CSS, logo and copy under <SRC>. Every claim, service name, link and product on the artboard must come from this repo. Where current copy is template filler (theme placeholder text, fake stats, stock testimonials, team or clients), drop it; do not invent replacements. If something essential is missing, show a plainly marked [TO SUPPLY] slot.
+
+Surface: <SURFACE, e.g. Decide/Learn: a visitor decides whether to get in touch>.
+
+Deliverable: one self-contained file design/artboard.html showing a single design direction as two frames side by side on a neutral board: desktop (1440px) and mobile (390px). Scale the board to fit the window, with a way to view at 100%. Inline CSS; reference repo images by relative path only for real brand assets.
+
+Art direction (required; the board must be visibly designed, not text on flat blocks):
+- One visual idea taken from the product itself (<VISUAL IDEA, e.g. a schematic of the real platform>), drawn with care and carried through the page. Only show relations the repo supports.
+- A deliberate display type pairing, contrasting section rhythm and clear scale contrast. Redraw the visual for mobile; do not shrink it.
+
+No AI slop: no blue/violet gradients, glassmorphism, three equal icon cards, icon toppers, coloured left rails, vanity numbers, everything centred, emoji, stock photos, decorative SVG art, unexamined Inter/system-ui, or words like "empower", "seamless", "unlock", "elevate", "cutting-edge". Make a real typographic and layout decision that fits the business, derived from the logo and brand colour. Copy is short and concrete. All text meets WCAG AA contrast.
+
+Only create files under design/. Do not edit anything else; the working tree may hold uncommitted work.
+
+Finish with a few lines: design decisions, what you dropped, and each [TO SUPPLY] slot.
