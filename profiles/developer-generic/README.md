@@ -17,7 +17,12 @@ The persona expects local clones under `D:\repos`. Change `SOUL.md` if yours liv
 Plugins are not bundled. Install and enable them:
 
     hermes -p developer-generic plugins install claude-subscription-directsdk
+    hermes -p developer-generic plugins install github-copilot
     hermes -p developer-generic plugins enable security-guidance
+
+For Copilot, sign in once per profile with your own GitHub account:
+
+    hermes -p developer-generic auth add copilot
 
 ## Not included
 
