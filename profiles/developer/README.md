@@ -1,6 +1,6 @@
 # developer profile
 
-Hermes profile for software development: persona, settings and 17 skills.
+Hermes profile for software development: persona, settings and 97 skills.
 
 ## Install
 
