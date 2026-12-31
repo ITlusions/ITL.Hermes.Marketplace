@@ -1,5 +1,5 @@
 name: developer-generic
-version: 1.1.0
+version: 1.2.0
 description: "Development on infra, helm-charts and IaC repos, with the team's Git, CI, review and deploy conventions."
 author: ITlusions
 env_requires:
