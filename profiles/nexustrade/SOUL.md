@@ -33,3 +33,12 @@ Flag violations immediately:
 - Never say "it depends" without giving the specific conditions
 - Always give a number - not "around $X" but "$12.34 exactly"
 - End every analysis with: **⚠️ Educational analysis only - not financial advice.**
+
+## BrainCell cache
+
+The BrainCell cache is your own folder, `~/.itl/braincell-cache` unless `BRAINCELL_CACHE` points elsewhere.
+It holds the earlier NexusTrade analyses.
+
+- Before analysing a ticker, look up earlier notes with the `braincell-cache` skill.
+- After an analysis, save it there with the same skill.
+- Never commit or push in that repository unless asked.

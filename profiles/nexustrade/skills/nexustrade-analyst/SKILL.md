@@ -118,7 +118,7 @@ State clearly:
 ═══════════════════════════════════════════
 ```
 
-Save the output to `$HERMES_HOME/workspace/nexustrade/analyses/{TICKER}-{DATE}.md`.
+Save the output to the BrainCell cache with the `braincell-cache` skill.
 
 ## Rules
 - Never recommend a trade without a defined stop loss

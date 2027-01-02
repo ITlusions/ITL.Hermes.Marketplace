@@ -20,5 +20,12 @@ risk calculators. It is read-only towards any broker and gives educational analy
 | `nexustrade-risk` | Challenges a trade plan |
 | `analyze`, `compare`, `position`, `size`, `journal`, `watchlist` | Slash commands |
 | `nexustrade-cli` | Needs the separate `nexustrade` package and a broker CLI, which are not published |
+| `braincell-cache` | Looks up earlier analyses and saves new ones in your BrainCell cache folder |
 
 Trade records are kept in the profile under `workspace/nexustrade/` and are not part of this distribution.
+
+## BrainCell cache
+
+The profile looks for a cache folder at `~/.itl/braincell-cache`; set `BRAINCELL_CACHE` to use another one. The index is
+rebuilt only if the folder has `.github/scripts/rebuild-cache-index.ps1`. See also
+[ITL.BrainCell](https://github.com/ITlusions/ITL.BrainCell).
