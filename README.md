@@ -22,6 +22,7 @@ Each directory under skills/ is one skill with a SKILL.md. Each directory under 
 | developer | Git, CI/CD, testing, secure coding, Helm, Pulumi and Kubernetes. See [profiles/developer](profiles/developer/README.md) |
 | developer-generic | Generic development on infra, helm-charts and IaC with team conventions. See [profiles/developer-generic](profiles/developer-generic/README.md) |
 | security-researcher | Authorized security testing, audits and exploitation labs. See [profiles/security-researcher](profiles/security-researcher/README.md) |
+| nexustrade | Trading analysis with risk rules and calculators, read-only towards the broker. See [profiles/nexustrade](profiles/nexustrade/README.md) |
 
 ## Use
 Private repo: set GITHUB_TOKEN (read-only Contents access) in the Hermes .env file.
