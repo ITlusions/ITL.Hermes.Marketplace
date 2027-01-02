@@ -15,6 +15,7 @@ Each directory under skills/ is one skill with a SKILL.md. Each directory under 
 | --- | --- | --- |
 | structured-reasoning | structured_reasoning | Answers a question with a fixed five-step procedure and logs each run to runs.jsonl |
 | decision-log | record_decision | Records the decision taken after a run, linked by run_id, in decisions.jsonl |
+| role-developer | none | The developer persona and its 16 skills as a managed plugin; update with `hermes plugins update role-developer` |
 
 ## Profiles
 | Profile | What it is for |
