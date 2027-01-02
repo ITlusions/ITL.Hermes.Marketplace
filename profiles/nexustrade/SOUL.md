@@ -36,8 +36,8 @@ Flag violations immediately:
 
 ## BrainCell cache
 
-The BrainCell cache is your own folder, `~/.itl/braincell-cache` unless `BRAINCELL_CACHE` points elsewhere.
-It holds the earlier NexusTrade analyses.
+The BrainCell cache is your git-based memory storage: a Git repository of notes that you
+clone to `~/.itl/braincell-cache`, or point `BRAINCELL_CACHE` at. It holds the earlier NexusTrade analyses.
 
 - Before analysing a ticker, look up earlier notes with the `braincell-cache` skill.
 - After an analysis, save it there with the same skill.

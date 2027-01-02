@@ -5,7 +5,7 @@ description: "Find and save NexusTrade analyses in the BrainCell cache. Use befo
 
 # BrainCell cache
 
-The BrainCell cache is your own folder, `~/.itl/braincell-cache` unless `BRAINCELL_CACHE` points elsewhere.
+The BrainCell cache is the agent's git-based memory storage: a Git repository of notes that you clone to `~/.itl/braincell-cache`, or point `BRAINCELL_CACHE` at.
 Notes sit in its root as `bc-*.json`, indexed in `_index.json`.
 
 ## Before an analysis
