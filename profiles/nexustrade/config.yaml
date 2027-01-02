@@ -1,0 +1,25 @@
+model:
+  default: claude-sonnet-5-6[1m]
+  provider: claude-subscription-directsdk-experimental
+  base_url: process://claude-subscription-directsdk-experimental
+  api_mode: chat_completions
+agent:
+  max_turns: 200
+  verbose: false
+  reasoning_effort: medium
+  personalities: {}
+platform_toolsets:
+  cli:
+  - browser
+  - clarify
+  - code_execution
+  - cronjob
+  - delegation
+  - file
+  - memory
+  - session_search
+  - skills
+  - terminal
+  - todo
+  - vision
+  - web
